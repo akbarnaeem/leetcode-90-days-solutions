@@ -1,0 +1,17 @@
+#include <stddef.h>
+
+int removeDuplicates(int* nums, int numsSize) {
+    if (nums == NULL || numsSize <= 0) {
+        return 0;
+    }
+
+    int write = 1;
+    for (int read = 1; read < numsSize; ++read) {
+        if (nums[read] != nums[write - 1]) {
+            nums[write] = nums[read];
+            ++write;
+        }
+    }
+
+    return write;
+}
