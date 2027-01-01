@@ -11,8 +11,9 @@ Consistency > intensity - building DSA one problem at a time.
 | 1 | 104 Maximum Depth of Binary Tree, 226 Invert Binary Tree | Trees, Recursion |
 | 2 | 704 Binary Search, 242 Valid Anagram | Binary Search, HashMap |
 | 3 | 1 Two Sum, 217 Contains Duplicate | HashMap, HashSet |
+| 4 | 58 Length of Last Word, 66 Plus One | Strings, Arrays |
 
-**Total solved on LeetCode: 41 problems** - all solutions are saved here in the language they were submitted in (C, Java and Python).
+**Total solved on LeetCode: 43 problems** - all solutions are saved here in the language they were submitted in (C, Java and Python).
 
 ## Structure
 
